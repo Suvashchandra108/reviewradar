@@ -1,0 +1,1029 @@
+{
+  "window": {
+    "start": "2026-11-15",
+    "end": "2026-12-12"
+  },
+  "focus_app": "PhonePe",
+  "low_star_reviews": {
+    "Google Pay": 5800,
+    "PhonePe": 1323,
+    "Paytm": 799
+  },
+  "actionable_reviews": {
+    "Google Pay": 1240,
+    "PhonePe": 610,
+    "Paytm": 401
+  },
+  "rating_mix": {
+    "Google Pay": {
+      "1": 0.0624,
+      "2": 0.0184,
+      "3": 0.043,
+      "4": 0.107,
+      "5": 0.7692
+    },
+    "Paytm": {
+      "1": 0.0532,
+      "2": 0.0068,
+      "3": 0.0118,
+      "4": 0.0416,
+      "5": 0.8866
+    },
+    "PhonePe": {
+      "1": 0.1026,
+      "2": 0.0168,
+      "3": 0.0342,
+      "4": 0.1156,
+      "5": 0.7308
+    }
+  },
+  "theme_share": {
+    "account_access": {
+      "Google Pay": 0.0605,
+      "Paytm": 0.0948,
+      "PhonePe": 0.1197
+    },
+    "ads_nagging": {
+      "Google Pay": 0.0073,
+      "Paytm": 0.0125,
+      "PhonePe": 0.0148
+    },
+    "app_performance": {
+      "Google Pay": 0.2419,
+      "Paytm": 0.2319,
+      "PhonePe": 0.3016
+    },
+    "customer_support": {
+      "Google Pay": 0.0242,
+      "Paytm": 0.0748,
+      "PhonePe": 0.0721
+    },
+    "fees_charges": {
+      "Google Pay": 0.0427,
+      "Paytm": 0.02,
+      "PhonePe": 0.0984
+    },
+    "financial_services": {
+      "Google Pay": 0.0282,
+      "Paytm": 0.1746,
+      "PhonePe": 0.0525
+    },
+    "fraud_unauthorised_debit": {
+      "Google Pay": 0.0274,
+      "Paytm": 0.0299,
+      "PhonePe": 0.0344
+    },
+    "payment_failure": {
+      "Google Pay": 0.1742,
+      "Paytm": 0.0723,
+      "PhonePe": 0.182
+    },
+    "refund_delay": {
+      "Google Pay": 0.0,
+      "Paytm": 0.0249,
+      "PhonePe": 0.0033
+    },
+    "rewards_cashback": {
+      "Google Pay": 0.2782,
+      "Paytm": 0.207,
+      "PhonePe": 0.0672
+    },
+    "security_block": {
+      "Google Pay": 0.0129,
+      "Paytm": 0.0075,
+      "PhonePe": 0.0016
+    },
+    "ux_feature_request": {
+      "Google Pay": 0.1024,
+      "Paytm": 0.0499,
+      "PhonePe": 0.0525
+    }
+  },
+  "theme_counts": {
+    "account_access": {
+      "Google Pay": 75,
+      "Paytm": 38,
+      "PhonePe": 73
+    },
+    "ads_nagging": {
+      "Google Pay": 9,
+      "Paytm": 5,
+      "PhonePe": 9
+    },
+    "app_performance": {
+      "Google Pay": 300,
+      "Paytm": 93,
+      "PhonePe": 184
+    },
+    "customer_support": {
+      "Google Pay": 30,
+      "Paytm": 30,
+      "PhonePe": 44
+    },
+    "fees_charges": {
+      "Google Pay": 53,
+      "Paytm": 8,
+      "PhonePe": 60
+    },
+    "financial_services": {
+      "Google Pay": 35,
+      "Paytm": 70,
+      "PhonePe": 32
+    },
+    "fraud_unauthorised_debit": {
+      "Google Pay": 34,
+      "Paytm": 12,
+      "PhonePe": 21
+    },
+    "payment_failure": {
+      "Google Pay": 216,
+      "Paytm": 29,
+      "PhonePe": 111
+    },
+    "refund_delay": {
+      "Google Pay": 0,
+      "Paytm": 10,
+      "PhonePe": 2
+    },
+    "rewards_cashback": {
+      "Google Pay": 345,
+      "Paytm": 83,
+      "PhonePe": 41
+    },
+    "security_block": {
+      "Google Pay": 16,
+      "Paytm": 3,
+      "PhonePe": 1
+    },
+    "ux_feature_request": {
+      "Google Pay": 127,
+      "Paytm": 20,
+      "PhonePe": 32
+    }
+  },
+  "avg_stars_by_theme": {
+    "account_access": 1.22,
+    "ads_nagging": 1.57,
+    "app_performance": 1.42,
+    "customer_support": 1.11,
+    "fees_charges": 1.51,
+    "financial_services": 1.13,
+    "fraud_unauthorised_debit": 1.19,
+    "payment_failure": 1.32,
+    "refund_delay": 1.0,
+    "rewards_cashback": 1.59,
+    "security_block": 1.25,
+    "ux_feature_request": 1.64
+  },
+  "rice": [
+    {
+      "name": "Payment status tracker + auto-reversal ETA",
+      "themes": [
+        "payment_failure",
+        "refund_delay"
+      ],
+      "impact": 3,
+      "confidence": 0.7,
+      "effort_pm": 2,
+      "reach": 113,
+      "rice": 118.6
+    },
+    {
+      "name": "Fee transparency before you pay",
+      "themes": [
+        "fees_charges"
+      ],
+      "impact": 2,
+      "confidence": 0.8,
+      "effort_pm": 1,
+      "reach": 60,
+      "rice": 96.0
+    },
+    {
+      "name": "Post-update stability programme",
+      "themes": [
+        "app_performance"
+      ],
+      "impact": 2,
+      "confidence": 0.5,
+      "effort_pm": 4,
+      "reach": 184,
+      "rice": 46.0
+    },
+    {
+      "name": "Self-serve account unblock and recovery",
+      "themes": [
+        "account_access"
+      ],
+      "impact": 3,
+      "confidence": 0.5,
+      "effort_pm": 3,
+      "reach": 73,
+      "rice": 36.5
+    },
+    {
+      "name": "Rewards that feel real",
+      "themes": [
+        "rewards_cashback"
+      ],
+      "impact": 1,
+      "confidence": 0.8,
+      "effort_pm": 1,
+      "reach": 41,
+      "rice": 32.8
+    },
+    {
+      "name": "Escalate to a human in 2 taps",
+      "themes": [
+        "customer_support"
+      ],
+      "impact": 2,
+      "confidence": 0.6,
+      "effort_pm": 2,
+      "reach": 44,
+      "rice": 26.4
+    }
+  ],
+  "weekly": [
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "account_access",
+      "n": 21
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "ads_nagging",
+      "n": 4
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "app_performance",
+      "n": 120
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "customer_support",
+      "n": 6
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "fees_charges",
+      "n": 23
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "financial_services",
+      "n": 16
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "fraud_unauthorised_debit",
+      "n": 19
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "payment_failure",
+      "n": 79
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "rewards_cashback",
+      "n": 148
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "security_block",
+      "n": 9
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-15",
+      "theme": "ux_feature_request",
+      "n": 63
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "account_access",
+      "n": 23
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "ads_nagging",
+      "n": 2
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "app_performance",
+      "n": 54
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "customer_support",
+      "n": 11
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "fees_charges",
+      "n": 13
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "financial_services",
+      "n": 4
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "fraud_unauthorised_debit",
+      "n": 8
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "payment_failure",
+      "n": 39
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "rewards_cashback",
+      "n": 73
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "security_block",
+      "n": 4
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-22",
+      "theme": "ux_feature_request",
+      "n": 22
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "account_access",
+      "n": 20
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "ads_nagging",
+      "n": 1
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "app_performance",
+      "n": 63
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "customer_support",
+      "n": 6
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "fees_charges",
+      "n": 9
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "financial_services",
+      "n": 7
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "fraud_unauthorised_debit",
+      "n": 2
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "payment_failure",
+      "n": 36
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "rewards_cashback",
+      "n": 68
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "security_block",
+      "n": 2
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-11-29",
+      "theme": "ux_feature_request",
+      "n": 17
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "account_access",
+      "n": 11
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "ads_nagging",
+      "n": 2
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "app_performance",
+      "n": 63
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "customer_support",
+      "n": 7
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "fees_charges",
+      "n": 8
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "financial_services",
+      "n": 8
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "fraud_unauthorised_debit",
+      "n": 5
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "payment_failure",
+      "n": 62
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "rewards_cashback",
+      "n": 56
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "security_block",
+      "n": 1
+    },
+    {
+      "app": "Google Pay",
+      "week": "2026-12-06",
+      "theme": "ux_feature_request",
+      "n": 25
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "account_access",
+      "n": 16
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "ads_nagging",
+      "n": 4
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "app_performance",
+      "n": 20
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "customer_support",
+      "n": 6
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "fees_charges",
+      "n": 3
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "financial_services",
+      "n": 14
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "fraud_unauthorised_debit",
+      "n": 4
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "payment_failure",
+      "n": 7
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "refund_delay",
+      "n": 3
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "rewards_cashback",
+      "n": 27
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "security_block",
+      "n": 2
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-15",
+      "theme": "ux_feature_request",
+      "n": 6
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "account_access",
+      "n": 5
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "app_performance",
+      "n": 19
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "customer_support",
+      "n": 9
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "fees_charges",
+      "n": 2
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "financial_services",
+      "n": 20
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "fraud_unauthorised_debit",
+      "n": 1
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "payment_failure",
+      "n": 3
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "refund_delay",
+      "n": 3
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "rewards_cashback",
+      "n": 13
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-22",
+      "theme": "ux_feature_request",
+      "n": 6
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "account_access",
+      "n": 9
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "app_performance",
+      "n": 21
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "customer_support",
+      "n": 6
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "fees_charges",
+      "n": 2
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "financial_services",
+      "n": 17
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "fraud_unauthorised_debit",
+      "n": 2
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "payment_failure",
+      "n": 6
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "refund_delay",
+      "n": 2
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "rewards_cashback",
+      "n": 18
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-11-29",
+      "theme": "ux_feature_request",
+      "n": 4
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "account_access",
+      "n": 8
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "ads_nagging",
+      "n": 1
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "app_performance",
+      "n": 33
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "customer_support",
+      "n": 9
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "fees_charges",
+      "n": 1
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "financial_services",
+      "n": 19
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "fraud_unauthorised_debit",
+      "n": 5
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "payment_failure",
+      "n": 13
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "refund_delay",
+      "n": 2
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "rewards_cashback",
+      "n": 25
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "security_block",
+      "n": 1
+    },
+    {
+      "app": "Paytm",
+      "week": "2026-12-06",
+      "theme": "ux_feature_request",
+      "n": 4
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "account_access",
+      "n": 17
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "ads_nagging",
+      "n": 5
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "app_performance",
+      "n": 46
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "customer_support",
+      "n": 13
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "fees_charges",
+      "n": 16
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "financial_services",
+      "n": 8
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "fraud_unauthorised_debit",
+      "n": 3
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "payment_failure",
+      "n": 25
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "rewards_cashback",
+      "n": 15
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-15",
+      "theme": "ux_feature_request",
+      "n": 5
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "account_access",
+      "n": 19
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "ads_nagging",
+      "n": 1
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "app_performance",
+      "n": 42
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "customer_support",
+      "n": 12
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "fees_charges",
+      "n": 20
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "financial_services",
+      "n": 5
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "fraud_unauthorised_debit",
+      "n": 5
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "payment_failure",
+      "n": 20
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "rewards_cashback",
+      "n": 10
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-22",
+      "theme": "ux_feature_request",
+      "n": 13
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "account_access",
+      "n": 21
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "ads_nagging",
+      "n": 3
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "app_performance",
+      "n": 58
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "customer_support",
+      "n": 10
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "fees_charges",
+      "n": 14
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "financial_services",
+      "n": 7
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "fraud_unauthorised_debit",
+      "n": 4
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "payment_failure",
+      "n": 30
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "refund_delay",
+      "n": 1
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "rewards_cashback",
+      "n": 6
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "security_block",
+      "n": 1
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-11-29",
+      "theme": "ux_feature_request",
+      "n": 8
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "account_access",
+      "n": 16
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "app_performance",
+      "n": 38
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "customer_support",
+      "n": 9
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "fees_charges",
+      "n": 10
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "financial_services",
+      "n": 12
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "fraud_unauthorised_debit",
+      "n": 9
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "payment_failure",
+      "n": 36
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "refund_delay",
+      "n": 1
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "rewards_cashback",
+      "n": 10
+    },
+    {
+      "app": "PhonePe",
+      "week": "2026-12-06",
+      "theme": "ux_feature_request",
+      "n": 6
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "share_mean_abs_error_pts": 1.87,
+  "top5_themes_gold": [
+    "rewards_cashback",
+    "app_performance",
+    "payment_failure",
+    "other_vague",
+    "financial_services"
+  ],
+  "top5_themes_predicted": [
+    "app_performance",
+    "rewards_cashback",
+    "payment_failure",
+    "account_access",
+    "financial_services"
+  ],
+  "rank_correlation": 0.935,
+  "n_labelled": 450,
+  "accuracy": 0.627,
+  "macro_f1": 0.472,
+  "majority_baseline": 0.176,
+  "per_theme": {
+    "account_access": {
+      "precision": 0.5,
+      "recall": 0.56,
+      "support": 32
+    },
+    "ads_nagging": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 9
+    },
+    "app_performance": {
+      "precision": 0.59,
+      "recall": 0.81,
+      "support": 78
+    },
+    "customer_support": {
+      "precision": 0.58,
+      "recall": 0.7,
+      "support": 20
+    },
+    "fees_charges": {
+      "precision": 0.74,
+      "recall": 0.77,
+      "support": 26
+    },
+    "financial_services": {
+      "precision": 0.49,
+      "recall": 0.5,
+      "support": 34
+    },
+    "fraud_unauthorised_debit": {
+      "precision": 0.5,
+      "recall": 0.12,
+      "support": 16
+    },
+    "other_vague": {
+      "precision": 0.56,
+      "recall": 0.38,
+      "support": 40
+    },
+    "payment_failure": {
+      "precision": 0.57,
+      "recall": 0.74,
+      "support": 46
+    },
+    "praise_neutral": {
+      "precision": 0.74,
+      "recall": 0.7,
+      "support": 33
+    },
+    "refund_delay": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "support": 6
+    },
+    "rewards_cashback": {
+      "precision": 0.81,
+      "recall": 0.87,
+      "support": 79
+    },
+    "security_block": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "support": 5
+    },
+    "ux_feature_request": {
+      "precision": 0.55,
+      "recall": 0.23,
+      "support": 26
+    }
+  }
+}
